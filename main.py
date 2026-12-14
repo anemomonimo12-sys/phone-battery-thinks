@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "3% left, and you spent me watching a stranger restock a fridge. Bold use of a dying witness."
+ENTRY = "3% left, and you spent me watching a stranger restock a fridge at 1 a.m. Bold use of a dying witness."
 
 
 def main() -> None:
