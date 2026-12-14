@@ -1,11 +1,6 @@
-"""Write the entry text for the phone-battery competition."""
-
 import os
 
-ENTRY = (
-    "I'm at 3% because you read 214 comments on a post "
-    "you already hated, before breakfast."
-)
+ENTRY = "3% left, and you spent me watching a stranger restock a fridge. Bold use of a dying witness."
 
 
 def main() -> None:
